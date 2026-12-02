@@ -4,4 +4,4 @@ I'm a product engineer, interface designer, and community builder based in San F
 
 Previously at Notion, where we shipped Dashboard View & Number Chart, and Vercel, on templates & integrations
 
-→ [edwardshturman.com](edwardshturman.com)
+→ [edwardshturman.com](https://edwardshturman.com)
