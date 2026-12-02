@@ -1,11 +1,7 @@
 # Edward Shturman
 
-Web developer, interface designer, and community builder based in San Francisco
+I'm a product engineer, interface designer, and community builder based in San Francisco
 
-## Now
+Previously at Notion, where we shipped Dashboard View & Number Chart, and Vercel, on templates & integrations
 
-Currently focused on running [compsigh](https://compsigh.club), the social computer science club for meeting cool people && building cool things at the University of San Francisco
-
-## Connect
-
-You can learn more about me & what I'm working on, and connect over on [my website](https://edwardshturman.com).
+→ [edwardshturman.com](edwardshturman.com)
